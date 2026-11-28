@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eee9e4">
+  <meta name="description" content="Свадебное приглашение Ивана и Дианы — 14 февраля 2027 года">
+  <title>Иван & Диана — свадебное приглашение</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="invitation" aria-label="Свадебное приглашение Ивана и Дианы">
+    <section class="section narrow" aria-label="Иван и Диана, 14 февраля 2027">
+      <img src="assets/01-cover.jpg" width="402" height="975" alt="Свадебное приглашение. Иван и Диана, 14 февраля 2027 года. Озеро с двумя лебедями и конверт." fetchpriority="high">
+    </section>
+    <section class="section narrow" aria-label="Приветствие">
+      <img src="assets/02-greeting.jpg" width="402" height="228" alt="Дорогие гости! Приглашаем вас разделить с нами радость создания нашей семьи." loading="lazy">
+    </section>
+    <section class="section narrow" aria-label="Программа дня">
+      <img src="assets/03-schedule.jpg" width="402" height="333" alt="Программа дня: 15:00 сбор гостей, 16:00 церемония, 17:00 ужин, 23:00 завершение вечера." loading="lazy">
+    </section>
+    <section class="section wide" aria-label="Дресс-код">
+      <img src="assets/04-dresscode.jpg" width="571" height="480" alt="Дресс-код: мужчины в классических костюмах, дамы в платьях в пол. Возьмите удобную обувь для танцев. Палитра шести оттенков: чёрный, бордовый, шоколадный, золотой, оливковый, шампань." loading="lazy">
+    </section>
+    <section class="section wide" aria-label="Место торжества">
+      <img src="assets/05-venue.jpg" width="571" height="170" alt="Место торжества: Хилтон Москва Ленинградская, Каланчёвская улица, 21/40." loading="lazy">
+      <a class="hotspot map" target="_blank" rel="noopener noreferrer" href="https://ya.ru/search?text=Hilton+Moscow+Leningradskaya+%D0%9A%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D1%91%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB.%2C+21%2F40&amp;oid=b%3A1118420659&amp;noreask=1" aria-label="Посмотреть карту места торжества"></a>
+    </section>
+    <section class="section wide" aria-label="Пожелания и благотворительность">
+      <img src="assets/06-wishes.jpg" width="571" height="292" alt="Пожелания: ваше присутствие — лучший подарок. Вместо цветов вы можете сделать пожертвование в один из фондов, которые мы поддерживаем." loading="lazy">
+      <a class="hotspot charity-forest" href="https://sibirsky.world/" target="_blank" rel="noopener noreferrer" aria-label="Защитить лес — открыть фонд"></a>
+      <a class="hotspot charity-orphans" href="https://a-dobra.ru/about/" target="_blank" rel="noopener noreferrer" aria-label="Помочь сиротам — открыть фонд"></a>
+    </section>
+    <section class="section wide rsvp" aria-label="Подтверждение присутствия">
+      <img src="assets/07-rsvp.jpg" width="571" height="465" alt="Подтверждение присутствия до 25 января 2027 года: имя, присутствие, плюс один, алкоголь, комментарий. Контакт организатора Марии: +7 916 930 0682. С любовью, Диана и Иван." loading="lazy">
+      <button class="hotspot rsvp-fields" id="rsvpFields" type="button" aria-label="Открыть анкету гостя"></button>
+      <button class="hotspot rsvp-submit" id="rsvpSubmit" type="button" aria-label="Ответить на приглашение"></button>
+      <a class="hotspot organizer" href="tel:+79169300682" aria-label="Позвонить организатору Марии: +7 916 930 0682"></a>
+    </section>
+    <section class="section wide" aria-label="Финальная картина с руками">
+      <img src="assets/08-hands.jpg" width="571" height="129" alt="Нарисованные руки жениха и невесты тянутся навстречу друг другу." loading="lazy">
+    </section>
+    <footer class="site-note">14 февраля 2027 · Иван и Диана</footer>
+  </main>
+  <dialog id="rsvpDialog" aria-labelledby="dialogTitle">
+    <form method="dialog" class="dialog-card">
+      <button class="close" value="close" aria-label="Закрыть">×</button>
+      <h2 id="dialogTitle">Подтверждение присутствия</h2>
+      <p>Пожалуйста, подтвердите присутствие до 25 января 2027 года.</p>
+      <p id="formStatus">Онлайн-анкета ещё не подключена. Когда будет готова Яндекс Форма, её ссылку можно добавить в файл config.js — и эта кнопка начнёт открывать её.</p>
+      <button class="dialog-button" value="close">Понятно</button>
+    </form>
+  </dialog>
+</body>
+</html>

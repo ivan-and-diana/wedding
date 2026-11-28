@@ -1,0 +1,32 @@
+:root {color-scheme:light; --paper:#eee9e4; --text:#302b27;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font-family:Georgia,serif}
+.invitation{max-width:620px;margin:0 auto;background:#eee8e2;box-shadow:0 10px 60px #1f1b1721}
+.section{position:relative;line-height:0;margin:0;overflow:hidden}
+.section img{display:block;width:100%;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.section.narrow{padding:0 10%;background:#eee9e4}
+.section.narrow img{width:100%}
+.section.wide{background:#eee9e4}
+.hotspot{position:absolute;display:block;cursor:pointer;z-index:2;border:0;background:transparent;padding:0;color:transparent;border-radius:20px}
+.hotspot:hover{background:#fff2}
+.hotspot:focus-visible{outline:3px solid #644f37;outline-offset:2px;background:#ffffff25}
+.map{left:28%;top:61%;width:44%;height:28%}
+.charity-forest{left:16%;top:68%;width:69%;height:11%}
+.charity-orphans{left:16%;top:81%;width:69%;height:11%}
+.rsvp-fields{left:12%;top:22%;width:77%;height:39%}
+.rsvp-submit{left:12%;top:62%;width:76%;height:11%}
+.organizer{left:20%;top:76%;width:62%;height:10%}
+.site-note{text-align:center;padding:24px 12px;font-size:12px;letter-spacing:.07em;color:#68635b}
+dialog{max-width:min(94vw,480px);width:100%;padding:0;border:1px solid #c9c1b6;border-radius:12px;box-shadow:0 20px 70px #0005;background:#f1ece6;color:#332c26}
+dialog::backdrop{background:#1b201bbb;backdrop-filter:blur(3px)}
+.dialog-card{position:relative;padding:26px 26px 30px;text-align:center;line-height:1.55}
+.dialog-card h2{font-size:23px;font-weight:normal;margin:14px 0}
+.dialog-card p{font-size:15px}
+.close{position:absolute;right:13px;top:7px;border:0;background:none;color:#514538;font-size:28px;cursor:pointer}
+.dialog-button{margin-top:12px;padding:13px 22px;background:#4d4d36;color:#fff;border:0;border-radius:6px;cursor:pointer;font:inherit}
+@media (min-width:800px){.invitation{margin-top:24px;margin-bottom:24px;border-radius:4px;overflow:hidden}}
+@media (max-width:500px){.section.narrow{padding:0 1.5%}.site-note{padding:14px 8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.third-charity{padding:8px 15% 16px;background:#e8e2df;text-align:center;line-height:1.4}
+.third-charity a{display:block;padding:9px 5px;background:#4f5039;color:white;border-radius:8px;text-decoration:none}
