@@ -1,32 +1,54 @@
-:root {color-scheme:light; --paper:#eee9e4; --text:#302b27;}
+
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--text);font-family:Georgia,serif}
-.invitation{max-width:620px;margin:0 auto;background:#eee8e2;box-shadow:0 10px 60px #1f1b1721}
-.section{position:relative;line-height:0;margin:0;overflow:hidden}
-.section img{display:block;width:100%;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
-.section.narrow{padding:0 10%;background:#eee9e4}
-.section.narrow img{width:100%}
-.section.wide{background:#eee9e4}
-.hotspot{position:absolute;display:block;cursor:pointer;z-index:2;border:0;background:transparent;padding:0;color:transparent;border-radius:20px}
-.hotspot:hover{background:#fff2}
-.hotspot:focus-visible{outline:3px solid #644f37;outline-offset:2px;background:#ffffff25}
-.map{left:28%;top:61%;width:44%;height:28%}
-.charity-forest{left:16%;top:68%;width:69%;height:11%}
-.charity-orphans{left:16%;top:81%;width:69%;height:11%}
-.rsvp-fields{left:12%;top:22%;width:77%;height:39%}
-.rsvp-submit{left:12%;top:62%;width:76%;height:11%}
-.organizer{left:20%;top:76%;width:62%;height:10%}
-.site-note{text-align:center;padding:24px 12px;font-size:12px;letter-spacing:.07em;color:#68635b}
-dialog{max-width:min(94vw,480px);width:100%;padding:0;border:1px solid #c9c1b6;border-radius:12px;box-shadow:0 20px 70px #0005;background:#f1ece6;color:#332c26}
-dialog::backdrop{background:#1b201bbb;backdrop-filter:blur(3px)}
-.dialog-card{position:relative;padding:26px 26px 30px;text-align:center;line-height:1.55}
-.dialog-card h2{font-size:23px;font-weight:normal;margin:14px 0}
-.dialog-card p{font-size:15px}
-.close{position:absolute;right:13px;top:7px;border:0;background:none;color:#514538;font-size:28px;cursor:pointer}
-.dialog-button{margin-top:12px;padding:13px 22px;background:#4d4d36;color:#fff;border:0;border-radius:6px;cursor:pointer;font:inherit}
-@media (min-width:800px){.invitation{margin-top:24px;margin-bottom:24px;border-radius:4px;overflow:hidden}}
-@media (max-width:500px){.section.narrow{padding:0 1.5%}.site-note{padding:14px 8px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.third-charity{padding:8px 15% 16px;background:#e8e2df;text-align:center;line-height:1.4}
-.third-charity a{display:block;padding:9px 5px;background:#4f5039;color:white;border-radius:8px;text-decoration:none}
+html,body{margin:0;padding:0;background:#eae5e0}
+.invitation{width:min(431px,100vw);aspect-ratio:431/2047;margin:0 auto;position:relative;container-type:inline-size;}
+.background{width:100%;height:100%;position:absolute;inset:0;display:block;}
+.text-layer{position:absolute;inset:0;}
+.text{position:absolute;white-space:normal;word-wrap:normal;overflow:visible;color:#29241f;text-shadow:none!important;filter:none!important;letter-spacing:0;font-weight:400;padding:0;margin:0;transform:none;}
+.text .linebreak{display:block;}
+.serif{font-family:'Times New Roman','Liberation Serif',serif;}
+.arial{font-family:Arial,'Liberation Sans',sans-serif;}
+.script{font-family:'Great Vibes','Z003','URW Chancery L',cursive;font-style:italic;}
+.linktext{text-decoration:none;white-space:nowrap;display:block;text-align:center;}
+.field-input{position:absolute;border:0;background:transparent;outline:0;box-shadow:none;padding:0;color:#28231e;font-family:Arial,sans-serif;line-height:1;appearance:none;-webkit-appearance:none;}
+.field-input::placeholder{color:#28231e;opacity:1;}
+.field-input.area{resize:none;}
+.submit{background:none;border:none;cursor:pointer;line-height:1;}
+.editor-on .text[contenteditable="true"]:focus{outline:1px dashed #9b874e;outline-offset:1px;}
+@media (max-width:431px){.invitation{width:100%;}}
+
+/* Редактор показывается только с параметром ?edit=1. */
+body.editor-on{padding-right:330px;}
+body.editor-on .invitation{outline:2px solid #b8afa5;outline-offset:0;}
+.editor-on .text[data-layer-id]:not(.linktext),.editor-on .linktext,.editor-on .submit{cursor:pointer;}
+.editor-on .text.editor-selected{outline:1.5px solid #a47733;outline-offset:2px;}
+.editor-on .text.editor-move{cursor:move;touch-action:none;}
+.editor-panel{position:fixed;right:0;top:0;bottom:0;width:322px;z-index:2000;overflow-y:auto;background:#fbf9f6;box-shadow:-5px 0 25px #0002;border-left:1px solid #d5ccc0;color:#332d26;padding:16px;font:14px/1.35 Arial,sans-serif;}
+.editor-panel *{box-sizing:border-box;}
+.editor-panel h2{margin:0 0 5px;font:600 19px/1.2 Arial,sans-serif;}
+.editor-panel .hint{font-size:12px;color:#625b52;}
+.editor-panel .small-title{font-weight:600;margin:14px 0 8px;}
+.editor-panel label{display:block;font-size:12px;color:#50483f;margin-top:8px;}
+.editor-panel input,.editor-panel select,.editor-panel textarea{width:100%;margin-top:4px;padding:7px;border:1px solid #c9c1b6;border-radius:5px;background:white;color:#2b2926;font:14px Arial,sans-serif;}
+.editor-panel textarea{resize:vertical;min-height:75px;}
+.editor-panel input[type="color"]{height:36px;padding:2px;}
+.editor-panel input[type="range"]{padding:0;}
+.editor-panel button{cursor:pointer;background:#57543a;border:0;border-radius:6px;color:white;font:13px Arial,sans-serif;padding:9px 10px;}
+.editor-panel button.secondary{background:#e8e1d8;color:#332a21;border:1px solid #d3cabf;}
+.editor-panel .button-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;}
+.editor-panel button.wide{width:100%;margin-top:10px;}
+.editor-panel button:disabled{opacity:.5;cursor:default;}
+.editor-panel .two-col{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.editor-panel .divider{height:1px;background:#d7cfc4;margin:16px 0;}
+.editor-panel .status{font-size:12px;margin:10px 0 0;color:#52643d;min-height:28px;}
+.editor-panel .is-hidden{display:none!important;}
+.editor-panel .checkrow{display:flex;align-items:center;gap:6px;margin-top:10px;}
+.editor-panel .checkrow input{width:auto;margin:0;}
+.editor-panel .checkrow label{margin:0;font-size:13px;}
+.editor-panel .footer-note{margin-top:12px;font-size:11px;color:#635b53;}
+@media (max-width:760px){
+  body.editor-on{padding-right:0;padding-bottom:305px;}
+  body.editor-on .invitation{margin:0 auto;}
+  .editor-panel{top:auto;bottom:0;right:0;left:0;width:100%;height:300px;border:0;border-top:2px solid #b8afa5;box-shadow:0 -4px 20px #0002;padding:12px 16px;}
+  .editor-panel h2{font-size:16px;}
+}
