@@ -6,7 +6,9 @@ html,body{margin:0;padding:0;background:#eae5e0}
 .text-layer{position:absolute;inset:0;}
 .text{position:absolute;white-space:normal;word-wrap:normal;overflow:visible;color:#29241f;text-shadow:none!important;filter:none!important;letter-spacing:0;font-weight:400;padding:0;margin:0;transform:none;}
 .text .linebreak{display:block;}
-.serif{font-family:'Times New Roman','Liberation Serif',serif;}
+/* Более близкая к исходному макету классическая антиква. */
+.serif{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;}
+
 .arial{font-family:Arial,'Liberation Sans',sans-serif;}
 .script{font-family:'Great Vibes','Z003','URW Chancery L',cursive;font-style:italic;}
 .linktext{text-decoration:none;white-space:nowrap;display:block;text-align:center;}
@@ -62,3 +64,8 @@ body.editor-on .invitation{outline:2px solid #b8afa5;outline-offset:0;}
 .alcohol-options input{accent-color:#5a5a3f}
 .rsvp-notice{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:3000;background:#f9f6f1;border:1px solid #bab09f;color:#312b22;border-radius:10px;padding:13px 15px;box-shadow:0 8px 26px #0003;font:14px/1.4 Arial,sans-serif;max-width:min(90vw,450px)}
 .submit:disabled{opacity:.65;cursor:progress}
+
+/* Центрируем подписи строго по середине уже нарисованных кнопок. */
+.linktext,.submit{transform:translateY(-50%)!important;line-height:1!important;display:flex!important;align-items:center;justify-content:center;}
+.linktext{min-height:16px;}
+.submit{min-height:19px;}
