@@ -70,7 +70,7 @@ function arrangeTextOnly(){
  signoff.style.top='4950px';
 }
 
-async function init(){merge(DEFAULT_LAYOUT);try{const response=await fetch('layout.json',{cache:'no-store'});if(response.ok)merge(await response.json())}catch(e){}try{const v=JSON.parse(localStorage.getItem(LS)||'null');if(v)merge(v)}catch(e){}applyAll();await Promise.all([document.fonts.ready,...$$('#text-layer img').map(im=>im.decode().catch(()=>{}))]);arrangeTextOnly();
+async function init(){merge(DEFAULT_LAYOUT);try{const response=await fetch('layout.json?v=14',{cache:'no-store'});if(response.ok)merge(await response.json())}catch(e){}try{const v=JSON.parse(localStorage.getItem(LS)||'null');if(v)merge(v)}catch(e){}applyAll();await Promise.all([document.fonts.ready,...$$('#text-layer img').map(im=>im.decode().catch(()=>{}))]);arrangeTextOnly();
  placeOrnaments();
  const observer=new ResizeObserver(placeOrnaments);
  $$('.section,.section .editable,.actions').forEach(el=>observer.observe(el));
