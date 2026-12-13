@@ -141,3 +141,9 @@ body:not(.editor-access) #open-editor,body:not(.editor-access) #editor{display:n
  -webkit-mask-image:linear-gradient(transparent 79.5%,#000 81%,#000 87.8%,transparent 89.2%);
  mask-image:linear-gradient(transparent 79.5%,#000 81%,#000 87.8%,transparent 89.2%);
 }
+
+/* Keep the footer in place while the layout and fonts load. */
+.footer .chat-block{top:4762px}
+.footer .organizer-block{top:4840px}
+.footer .signoff{top:4950px}
+#confirm{top:3380.42px}
