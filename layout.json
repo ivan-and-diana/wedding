@@ -17,14 +17,14 @@
       "y": 71
     },
     "invitation-phrase": {
-      "fontSize": 18,
-      "x": 2,
-      "y": 22
+      "fontSize": 29,
+      "x": 0,
+      "y": 0
     },
     "h1": {
-      "width": 73,
-      "x": -2,
-      "y": 15
+      "width": 70,
+      "x": 0,
+      "y": 0
     },
     "h2": {
       "width": 70,
