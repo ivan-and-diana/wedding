@@ -1,71 +1,106 @@
+@font-face{font-family:Antarctic;src:url('Antarctic.otf') format('opentype');font-display:swap}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e8e2d9;color:#514033;font:29px/1.26 'Cormorant Garamond',Georgia,serif}
+.invitation{--scale:1;position:relative;width:min(100%,682px);height:calc(5480px * var(--scale));margin:0 auto 30px;background:#d9b78c;box-shadow:0 12px 40px #4c352327;overflow:hidden}
+.background-layer{position:absolute;inset:0;pointer-events:none;z-index:0}.background-layer img{display:block;width:100%;height:100%;object-fit:fill;transform:translate(var(--bgx,0px),var(--bgy,0px)) scale(var(--bgs,1));transform-origin:top center}
+.text-layer{position:absolute;left:0;top:0;width:682px;height:5480px;transform-origin:0 0;transform:scale(var(--scale)) translate(var(--layerx,0px),var(--layery,0px));z-index:1;text-align:center}
+.cover,.envelope,.section,.footer{position:absolute;left:52px;width:578px;margin:0;padding:0}.cover{top:84px;color:#fff4de;text-shadow:0px 2px 6px #302013ba}.script{font-family:Antarctic,Georgia,serif;line-height:1.55;font-weight:400}.cover .script{font-size:66px;line-height:1.3}.rule{color:#f5dcac;font-size:26px;margin:8px auto 12px}.couple{margin:15px auto 18px;font-size:53px;letter-spacing:.065em;font-weight:500;line-height:1.2}.couple span{font-size:42px}.date{margin:6px auto 0;font-size:35px}.city{font-size:23px;margin:0;letter-spacing:.25em}
+.envelope{top:726px;left:150px;width:382px;color:#60462d}.envelope .headline{width:93%;margin:0 auto 8px}.envelope p{font-size:26px;line-height:1.07;max-width:370px;margin:0 auto;}
+.section .headline{width:510px;margin:0 auto 34px;line-height:0}.headline img{width:100%;height:auto;display:block}.section p{font-size:30px;line-height:1.23;max-width:550px;margin:0 auto 25px}.section .small-heading{width:430px;margin:42px auto 24px}
+#program{top:1070px}#program .headline{margin-bottom:55px}.schedule{margin:0 auto;width:440px;display:grid;gap:25px;font-size:32px}.schedule div{display:grid;grid-template-columns:105px 1fr;gap:16px;text-align:left}.schedule b{font-weight:500}
+#dress{top:1600px}#dress .headline{margin-bottom:62px}#dress .shoes{margin-top:42px;font-style:italic}
+#dress .small-heading{margin-top:-165px}.swatches{display:flex;justify-content:center;gap:17px;margin:0 auto;max-width:525px}.swatches img{width:88px;height:88px;object-fit:cover;border-radius:50%;border:1px solid #d5c6b7;box-shadow:0px 2px 7px #30251d30}
+#venue{top:2150px}#venue .headline{margin-bottom:58px}#venue p{margin:0 auto 12px}
+.action{display:flex;align-items:center;justify-content:center;min-height:64px;text-decoration:none;background:#f1e7d8ba;border:1px solid #ad8c6b58;border-radius:3px;color:#765a41;padding:9px 14px;letter-spacing:.04em;font:25px/1.15 'Cormorant Garamond',Georgia,serif;cursor:pointer}
+.venue .action{max-width:330px;margin:28px auto 0}
+#wishes{top:2540px}#wishes .headline{margin-bottom:67px}#wishes p{margin-bottom:35px}.actions{display:flex;flex-direction:column;gap:14px;max-width:500px;margin:46px auto 0}
+#confirm{top:3410px}#confirm .headline{margin-bottom:49px}#confirm>p{margin-bottom:32px}
+.rsvp{width:500px;margin:35px auto 0;display:flex;flex-direction:column;gap:22px;text-align:left;font:24px/1.3 Arial,sans-serif;color:#634d3c}.rsvp .field{display:block}.rsvp input[type=text],.rsvp textarea{width:100%;margin-top:9px;border:1px solid #d6c6b6;border-radius:5px;background:#fffcf8de;font:24px/1.3 Arial,sans-serif;color:#3e342b;padding:15px}.rsvp textarea{resize:vertical;min-height:100px}.rsvp fieldset{margin:0;padding:0;border:0;min-width:0}.rsvp legend{margin-bottom:10px}.rsvp small{font-size:17px}.rsvp .options{display:flex;flex-wrap:wrap;gap:14px 23px}.rsvp .options label{display:flex;align-items:center;gap:9px}.rsvp input[type=checkbox],.rsvp input[type=radio]{accent-color:#917e70;width:21px;height:21px}.rsvp .alcohol{display:grid;grid-template-columns:1fr 1fr;gap:13px 10px}.rsvp .submit{width:100%;font-size:25px}.rsvp .submit:disabled{opacity:.5}.form-status{font:18px/1.35 Arial,sans-serif;margin:0!important}
+.footer{top:4550px}.footer p{margin:0 auto 24px;max-width:540px;font-size:30px}.footer a{color:#735536;text-underline-offset:4px}.footer .small-note{font-size:24px;margin-top:8px;margin-bottom:50px}.signoff{font-size:60px;margin:35px auto 0;color:#4f3927}
+.editable{position:relative;transform:translate(var(--x,0px),var(--y,0px));will-change:transform}.editing .editable{touch-action:none;cursor:grab}.editing .editable:hover{outline:2px dashed #aa8555}.editing .editable.selected{outline:3px dashed #8e6537;outline-offset:5px;z-index:6}.editing .editable.content-edit{touch-action:auto;cursor:text}
+.edit-trigger{position:fixed;right:13px;bottom:15px;z-index:100;background:#302822;color:white;border:0;border-radius:24px;padding:12px 17px;font:13px Arial,sans-serif;cursor:pointer}.editor{position:fixed;right:12px;top:15px;z-index:110;width:min(355px,calc(100vw - 24px));max-height:calc(100vh - 30px);overflow:auto;background:#fffdf9;border:1px solid #d5c9b9;box-shadow:0 8px 40px #23190f48;padding:15px;border-radius:8px;font:12px/1.5 Arial,sans-serif;color:#43362d}.editor-title,.tabbar,.readout{display:flex;gap:8px;align-items:center;justify-content:space-between}.editor button{background:#f2ebe1;color:#45362a;border:1px solid #d6c6b5;padding:8px;border-radius:4px;cursor:pointer}.editor .active{background:#4b3b32;color:#fff}.editor .tabbar{margin:13px 0}.editor .tab{flex:1}.editor label{display:block;margin:11px 0}.editor input[type=number]{display:block;width:100%;padding:6px;border:1px solid #cfbea9;border-radius:3px}.editor input[type=range]{width:100%}.editor input[type=file]{width:100%;font-size:11px;margin-top:6px}.editor .readout label{width:48%}.editor .small,.editor-hint{color:#6a6058;font-size:11px}.editor .selected-name{font-weight:bold;background:#f6eee5;padding:7px;margin:10px 0}.editor .file-label{background:#f2ebe1;padding:10px}.editor .checkline{display:flex;gap:6px}.editor button:disabled,.editor input:disabled{opacity:.55}.editor-pane>button{margin-top:6px}.editor #close-editor{font-size:18px;border:0;background:none}.editor .group-title{font-size:12px;font-weight:bold;margin:18px 0 4px}
+@media(max-width:682px){body{background:#e8e2d9}.invitation{box-shadow:none;margin:0 auto}}@media print{.editor,.edit-trigger{display:none!important}.invitation{box-shadow:none;margin:0 auto}}
 
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;background:#eae5e0}
-.invitation{width:min(431px,100vw);aspect-ratio:431/2047;margin:0 auto;position:relative;container-type:inline-size;}
-.background{width:100%;height:100%;position:absolute;inset:0;display:block;}
-.text-layer{position:absolute;inset:0;}
-.text{position:absolute;white-space:normal;word-wrap:normal;overflow:visible;color:#29241f;text-shadow:none!important;filter:none!important;letter-spacing:0;font-weight:400;padding:0;margin:0;transform:none;}
-.text .linebreak{display:block;}
-/* Более близкая к исходному макету классическая антиква. */
-.serif{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;}
+/* Precision text editing controls, independent of the background */
+.movement-tools{margin:12px 0;padding:12px;border:1px solid #e3d6c6;background:#fbf5ed;border-radius:8px}
+.movement-tools .move-heading{font-size:12px;font-weight:700;margin-bottom:8px}
+.direction-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,36px);gap:4px;width:144px;margin:0 auto 10px}
+.direction-grid button{font-size:23px;font-weight:600;line-height:1;padding:2px!important;touch-action:manipulation}
+.direction-grid button:nth-child(1){grid-column:2;grid-row:1}
+.direction-grid button:nth-child(2){grid-column:1;grid-row:2}
+.direction-grid button:nth-child(3){grid-column:2;grid-row:3}
+.direction-grid button:nth-child(4){grid-column:3;grid-row:2}
+.fine-controls select{width:100%;padding:7px;border:1px solid #d6c6b5;border-radius:4px;background:white}
+.fine-controls>div{display:flex;gap:7px}.fine-controls>div button{flex:1;min-height:36px}
+.editor button:focus-visible,.editing .editable:focus-visible{outline:2px solid #684329;outline-offset:3px}
 
-.arial{font-family:Arial,'Liberation Sans',sans-serif;}
-.script{font-family:'Great Vibes','Z003','URW Chancery L',cursive;font-style:italic;}
-.linktext{text-decoration:none;white-space:nowrap;display:block;text-align:center;}
-.field-input{position:absolute;border:0;background:transparent;outline:0;box-shadow:none;padding:0;color:#28231e;font-family:Arial,sans-serif;line-height:1;appearance:none;-webkit-appearance:none;}
-.field-input::placeholder{color:#28231e;opacity:1;}
-.field-input.area{resize:none;}
-.submit{background:none;border:none;cursor:pointer;line-height:1;}
-.editor-on .text[contenteditable="true"]:focus{outline:1px dashed #9b874e;outline-offset:1px;}
-@media (max-width:431px){.invitation{width:100%;}}
+.signoff{color:#fff3dc;text-shadow:0 2px 9px #24160cb8}
 
-/* Редактор показывается только с параметром ?edit=1. */
-body.editor-on{padding-right:330px;}
-body.editor-on .invitation{outline:2px solid #b8afa5;outline-offset:0;}
-.editor-on .text[data-layer-id]:not(.linktext),.editor-on .linktext,.editor-on .submit{cursor:pointer;}
-.editor-on .text.editor-selected{outline:1.5px solid #a47733;outline-offset:2px;}
-.editor-on .text.editor-move{cursor:move;touch-action:none;}
-.editor-panel{position:fixed;right:0;top:0;bottom:0;width:322px;z-index:2000;overflow-y:auto;background:#fbf9f6;box-shadow:-5px 0 25px #0002;border-left:1px solid #d5ccc0;color:#332d26;padding:16px;font:14px/1.35 Arial,sans-serif;}
-.editor-panel *{box-sizing:border-box;}
-.editor-panel h2{margin:0 0 5px;font:600 19px/1.2 Arial,sans-serif;}
-.editor-panel .hint{font-size:12px;color:#625b52;}
-.editor-panel .small-title{font-weight:600;margin:14px 0 8px;}
-.editor-panel label{display:block;font-size:12px;color:#50483f;margin-top:8px;}
-.editor-panel input,.editor-panel select,.editor-panel textarea{width:100%;margin-top:4px;padding:7px;border:1px solid #c9c1b6;border-radius:5px;background:white;color:#2b2926;font:14px Arial,sans-serif;}
-.editor-panel textarea{resize:vertical;min-height:75px;}
-.editor-panel input[type="color"]{height:36px;padding:2px;}
-.editor-panel input[type="range"]{padding:0;}
-.editor-panel button{cursor:pointer;background:#57543a;border:0;border-radius:6px;color:white;font:13px Arial,sans-serif;padding:9px 10px;}
-.editor-panel button.secondary{background:#e8e1d8;color:#332a21;border:1px solid #d3cabf;}
-.editor-panel .button-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;}
-.editor-panel button.wide{width:100%;margin-top:10px;}
-.editor-panel button:disabled{opacity:.5;cursor:default;}
-.editor-panel .two-col{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
-.editor-panel .divider{height:1px;background:#d7cfc4;margin:16px 0;}
-.editor-panel .status{font-size:12px;margin:10px 0 0;color:#52643d;min-height:28px;}
-.editor-panel .is-hidden{display:none!important;}
-.editor-panel .checkrow{display:flex;align-items:center;gap:6px;margin-top:10px;}
-.editor-panel .checkrow input{width:auto;margin:0;}
-.editor-panel .checkrow label{margin:0;font-size:13px;}
-.editor-panel .footer-note{margin-top:12px;font-size:11px;color:#635b53;}
-@media (max-width:760px){
-  body.editor-on{padding-right:0;padding-bottom:305px;}
-  body.editor-on .invitation{margin:0 auto;}
-  .editor-panel{top:auto;bottom:0;right:0;left:0;width:100%;height:300px;border:0;border-top:2px solid #b8afa5;box-shadow:0 -4px 20px #0002;padding:12px 16px;}
-  .editor-panel h2{font-size:16px;}
+/* ТОЛЬКО ТЕКСТ: равномерно распределяем семь секций поверх НЕИЗМЕННОГО фона. */
+#palette{position:absolute;left:52px;width:578px;top:2050px;}
+#palette .small-heading{width:430px;margin:0 auto 34px;}
+#palette .swatches{display:flex;justify-content:center;gap:17px;margin:0 auto;max-width:525px;}
+#palette .swatches img{width:88px;height:88px;object-fit:cover;border-radius:50%;border:1px solid #d5c6b7;box-shadow:0 2px 7px #30251d30;}
+/* Верх/низ фона и заголовки не изменены. Дополнительный текст чуть мельче. */
+.footer [data-id="chat-intro"], .footer [data-id="organizer"]{line-height:1.28;}
+
+/* Версия с исправлениями: изменяется только текстовый слой, 01_ФОН.png не тронут. */
+.footer{top:0;left:52px;width:578px;height:5480px;pointer-events:none}
+.footer .footer-block,.footer .signoff{pointer-events:auto}
+.footer .footer-block{position:absolute;left:0;width:100%;margin:0;text-align:center}
+.footer .chat-block{top:0}
+.footer .organizer-block{top:125px}
+.footer .footer-block p{margin:0 auto 7px;line-height:1.22}
+.footer .chat-block p:first-child,.footer .organizer-block p:first-child{font-size:25px}
+.footer .organizer-block p:last-child{font-size:25px;margin-top:3px}
+.footer .chat-block .small-note{font-size:19px;margin:6px auto 0}
+.footer .signoff{position:absolute;top:5110px;left:0;width:100%;margin:0;line-height:1.3}
+/* Скрытый слой фона остаётся пиксельно идентичным оригиналу. */
+
+/* v5: единственная правка текстового слоя — тёмная финальная подпись. */
+.footer .signoff{color:#60432f;text-shadow:0 1px 3px #f7e0b750}
+
+
+/* v6 — только три согласованные локальные правки верхнего текстового слоя. */
+/* Невидимая тёплая подсветка тонкого Antarctic сохраняет каллиграфию. */
+.cover .script {
+  color:#fff9e9;
+  -webkit-text-stroke:.32px rgba(69,35,18,.68);
+  text-shadow:0 1px 2px rgba(39,20,11,.88),
+              0 0 9px rgba(35,16,10,.6),
+              0 0 19px rgba(255,226,180,.78);
 }
-/* Послойные интерактивные элементы RSVP — фон остаётся нетронутым. */
-.alcohol-choice{cursor:pointer;display:flex;justify-content:space-between;align-items:center;text-align:left;line-height:1!important;z-index:6;}
-.alcohol-choice span{font-size:1.6em;color:#626043;line-height:.7}
-.alcohol-options{position:absolute;z-index:90;background:#f9f4ed;border:1px solid #bfb3a7;border-radius:6px;box-shadow:0 6px 16px #211a1640;padding:10px 12px;font:12px/1.4 Arial,sans-serif;color:#312a25;}
-.alcohol-options[hidden],.rsvp-notice[hidden]{display:none}
-.alcohol-options p{font-size:12px;margin:0 0 7px}
-.alcohol-options label{display:block;padding:4px 0;cursor:pointer}
-.alcohol-options input{accent-color:#5a5a3f}
-.rsvp-notice{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:3000;background:#f9f6f1;border:1px solid #bab09f;color:#312b22;border-radius:10px;padding:13px 15px;box-shadow:0 8px 26px #0003;font:14px/1.4 Arial,sans-serif;max-width:min(90vw,450px)}
-.submit:disabled{opacity:.65;cursor:progress}
+/* Лёгкое свечное свечение имён и даты, без перемещения надписей. */
+.cover .couple,.cover .date{
+  color:#fff9e9;
+  text-shadow:0 1px 3px rgba(41,20,11,.95),
+              0 0 10px rgba(255,234,189,.88),
+              0 0 22px rgba(241,183,100,.50);
+  -webkit-text-stroke:.18px rgba(85,43,19,.35);
+}
 
-/* Центрируем подписи строго по середине уже нарисованных кнопок. */
-.linktext,.submit{transform:translateY(-50%)!important;line-height:1!important;display:flex!important;align-items:center;justify-content:center;}
-.linktext{min-height:16px;}
-.submit{min-height:19px;}
+/* v7 — ONLY agreed partial edits; approved background remains byte-identical. */
+/* Revert to v5 visible insert: Anna Monro art and previous phrase. */
+.envelope{top:726px;left:150px;width:382px;}
+.envelope .headline{width:93%;margin:0 auto 8px;}
+.envelope p{font-size:26px;line-height:1.07;max-width:370px;margin:0 auto;}
+/* Heading «Палитра дня» is removed; move the five EXISTING satin circles up. */
+#palette .swatches{position:absolute;top:-80px;left:26px;width:525px;max-width:525px;}
+/* The supplied fashion illustration belongs to the independently editable text/decor layer. */
+#palette .fashion-pair{display:block;position:absolute;left:166px;top:22px;width:150px;height:auto;z-index:2;transform-origin:top left;object-fit:contain;}
+
+/* v8: only remove fashion couple, reduce and raise palette circles; background stays intact. */
+#palette .fashion-pair{display:none!important}
+#palette .swatches{top:-125px;left:62px;width:454px;max-width:454px;gap:15px}
+#palette .swatches img{width:72px;height:72px;flex:0 0 72px}
+.background-layer::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("edge-glimmer.png") center top / 100% 100% no-repeat;z-index:1}
+
+/* v9: only the program, dress and palette; all later sections remain at their approved coordinates. */
+#program .schedule {font-size:29px; width:440px}
+#program .schedule>div {grid-template-columns:105px 1fr;align-items:center;gap:16px;min-height:40px}
+#program .schedule .time-glyph {display:block;width:83px;height:auto;max-height:42px;object-fit:contain;object-position:center center}
+#program .schedule span {font-size:29px;line-height:1.24}
+#dress [data-id="dress-copy"],#dress [data-id="shoes-copy"] {font-size:29px;line-height:1.23}
+
+/* Publication: editor is available only in the special ?edit=1 view. */
+body:not(.editor-access) #open-editor,body:not(.editor-access) #editor{display:none!important}

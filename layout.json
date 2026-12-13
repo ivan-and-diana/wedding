@@ -1,0 +1,124 @@
+{
+  "elements": {
+    "names": {
+      "x": 0,
+      "y": 38
+    },
+    "cover-caption": {
+      "x": 3,
+      "y": -8
+    },
+    "city": {
+      "x": -2,
+      "y": 88
+    },
+    "date": {
+      "x": 2,
+      "y": 71
+    },
+    "invitation-phrase": {
+      "fontSize": 18,
+      "x": 2,
+      "y": 22
+    },
+    "h1": {
+      "width": 73,
+      "x": -2,
+      "y": 15
+    },
+    "h2": {
+      "width": 70,
+      "x": 0,
+      "y": -54
+    },
+    "schedule": {
+      "x": 6,
+      "y": -78,
+      "fontSize": 29
+    },
+    "h3": {
+      "x": 7,
+      "y": -225,
+      "width": 50
+    },
+    "dress-copy": {
+      "x": -2,
+      "y": -265,
+      "fontSize": 29
+    },
+    "shoes-copy": {
+      "x": 3,
+      "y": -288,
+      "fontSize": 29
+    },
+    "signoff": {
+      "x": -1,
+      "y": 0,
+      "fontSize": 61
+    },
+    "h6": {
+      "width": 53,
+      "x": 2,
+      "y": 41
+    },
+    "wishes-copy": {
+      "fontSize": 29
+    },
+    "charity-copy": {
+      "fontSize": 29
+    },
+    "h5": {
+      "width": 80,
+      "x": 2,
+      "y": 36
+    },
+    "venue-name": {
+      "x": 0,
+      "y": 0,
+      "fontSize": 29
+    },
+    "venue-address": {
+      "fontSize": 29
+    },
+    "h4": {
+      "width": 59
+    },
+    "swatches": {
+      "x": -1,
+      "y": -26
+    },
+    "deadline-copy": {
+      "fontSize": 29
+    },
+    "h7": {
+      "width": 68,
+      "x": -1,
+      "y": 11
+    },
+    "chat-intro": {
+      "x": 1,
+      "y": 0,
+      "fontSize": 25
+    },
+    "chat-note": {
+      "x": -1,
+      "y": -22,
+      "fontSize": 22
+    },
+    "organizer": {
+      "x": 0,
+      "y": 0,
+      "fontSize": 25
+    }
+  },
+  "background": {
+    "scale": 100,
+    "x": 0,
+    "y": 0,
+    "show": true
+  },
+  "textLayer": {
+    "x": 0,
+    "y": 0
+  }
+}
