@@ -134,3 +134,10 @@ body:not(.editor-access) #open-editor,body:not(.editor-access) #editor{display:n
 .patch:after{background-position:0 -1543px;mask-image:linear-gradient(transparent,black)}
 .patch.second:before{background-position:0 -3433px}
 .patch.second:after{background-position:0 -3493px}
+
+/* Reposition only the strip containing the hands; preserve the lower fade and candles. */
+.background-layer .hands-background{
+ position:absolute;left:0;top:calc(-48px * var(--scale));
+ -webkit-mask-image:linear-gradient(transparent 79.5%,#000 81%,#000 87.8%,transparent 89.2%);
+ mask-image:linear-gradient(transparent 79.5%,#000 81%,#000 87.8%,transparent 89.2%);
+}

@@ -3,7 +3,7 @@
 <title>Иван & Диана — 14.02.2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14"></head><body>
+<link rel="stylesheet" href="style.css?v=14-hands"></head><body>
 <aside id="editor" class="editor" hidden><div class="editor-title"><strong>Редактор · фон и текст</strong><button type="button" id="close-editor" title="Закрыть">×</button></div>
 <div class="tabbar"><button type="button" class="tab active" data-tab="text">Текст</button><button type="button" class="tab" data-tab="save">Сохранение</button></div>
 <div class="editor-pane" data-pane="text"><div class="editor-hint">Выбери текст, заголовок или кнопку. Двигай мышью или стрелками ниже. С клавиатуры: ← ↑ → ↓, с Shift — по 10 px. Размер меняй кнопками +/- либо полями.</div><div class="selected-name" id="selected-name">Выбери элемент на странице</div>
@@ -29,7 +29,7 @@
 <div class="editor-pane" data-pane="save" hidden><button type="button" id="export-json">Скачать настройки JSON</button><label class="file-label">Загрузить настройки JSON <input type="file" id="import-json" accept="application/json,.json"></label><button type="button" id="reset-all">Сбросить всё</button><p class="small">Изменения запоминаются в этом браузере. Чтобы перенести их на сайт и другим людям, скачай JSON и положи его рядом с index.html под именем <code>layout.json</code>. Изменения текста и размеров будут подхвачены автоматически.</p></div>
 </aside>
 <button type="button" id="open-editor" class="edit-trigger">Редактор слоёв</button>
-<main class="invitation" id="invitation"><div id="background-layer" class="background-layer" aria-hidden="true"><img id="background-image" src="01_ФОН.png" alt=""><img class="lower-background" src="01_ФОН.png" alt=""></div>
+<main class="invitation" id="invitation"><div id="background-layer" class="background-layer" aria-hidden="true"><img id="background-image" src="01_ФОН.png" alt=""><img class="lower-background" src="01_ФОН.png" alt=""><img class="hands-background" src="01_ФОН.png" alt=""></div>
 <div class="ornaments" aria-hidden="true">
 <div class="patch" style="top:1530px"></div><div class="patch second" style="top:3320px"></div>
 <svg class="divider" style="position:absolute;left:91px;top:1301px;transform:translateY(-50%)" width="500" height="32" viewBox="0 0 500 32" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gold0" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#aa8234"/><stop offset=".29" stop-color="#b59240"/><stop offset=".55" stop-color="#856024"/><stop offset=".85" stop-color="#b29445"/><stop offset="1" stop-color="#906521"/></linearGradient></defs><g fill="url(#gold0)" opacity=".88"><path d="M3 16 Q118 14.85 190 14.9 L190 17.1 Q118 17.15 3 16 M188.8 16 L191 13.2 193.2 16 191 18.8Z"/>
@@ -89,5 +89,5 @@
   <div class="script signoff editable" data-id="signoff" data-label="Подпись" data-text="1">С любовью, Диана и Иван</div>
 </footer>
 </div></main>
-<script src="app.js?v=14-rsvp"></script>
+<script src="app.js?v=14-hands"></script>
 </body></html>
