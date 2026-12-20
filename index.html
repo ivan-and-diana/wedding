@@ -373,7 +373,7 @@ html{-webkit-text-size-adjust:100%}
 #invitation .action:is(:hover,:focus-visible){outline-color:var(--gate-gold);border-color:var(--gate-gold)}
 .answer-heart{display:inline-block;width:1em;height:1em;vertical-align:-.18em;overflow:hidden}
 .answer-heart img{display:block;width:160%;height:160%;max-width:none;transform:translate(-17.8%,-17.5%);filter:url(#heart-ink)}
-.gate-shadow{position:absolute;top:999px;right:-18px;width:255px;height:754px;pointer-events:none;opacity:.155;mask-image:linear-gradient(transparent,rgba(0,0,0,.2) 12%,#000 34%,#000d 56%,#0003 80%,transparent 99%);filter:blur(2.4px)}
+.gate-shadow{position:absolute;top:1070px;right:-18px;transform-origin:right center;transform:scaleX(1.13);width:255px;height:754px;pointer-events:none;opacity:.155;mask-image:linear-gradient(transparent,rgba(0,0,0,.2) 12%,#000 34%,#000d 56%,#0003 80%,transparent 99%);filter:blur(2.4px)}
 .gate-shadow:before{content:"";position:absolute;inset:0;background:url(portals.webp) -2556px -1296px /2914px 2240px no-repeat;filter:url(#shadow-ink);transform:skewY(-11deg) skewX(-5deg);mask-image:linear-gradient(90deg,transparent,#0002 8%,#0009 24%,black 53%,black 87%,transparent)}
 
 </style><style>
@@ -430,6 +430,16 @@ html:has(#looks[open]){overflow:hidden}
 .tones span:nth-child(5){--satin:url("01932db537cc.webp")}
 .tones span:nth-child(3)::before{background-size:182% auto;background-position:center top;filter:brightness(1.12) contrast(.97)}
 .tones span:nth-child(5)::before{filter:brightness(1.25) contrast(.84)}
+</style><style>
+.calendar{width:532px;margin:40px auto 0;text-align:center;color:#503722;font-family:'Cormorant Offline',serif;font-weight:400}
+.month{font-size:29px;line-height:1.23}
+.year{font-size:29px;letter-spacing:3px;display:flex;align-items:center;justify-content:center;gap:17px;margin:1px auto 18px}
+.year:before,.year:after{content:'';width:48px;height:1px;background:#af824e}
+.week,.dates{display:grid;grid-template-columns:repeat(7,1fr)}
+.week{font-size:29px;padding:0 0 10px;border-bottom:1px solid #a878448c;margin-bottom:3px}
+.dates{font-size:29px;line-height:59px}
+.wedding-day{position:relative;isolation:auto}
+.wedding-day svg{position:absolute;width:70px;height:62px;left:50%;top:calc(50% + 4px);transform:translate(-50%,-50%);overflow:visible}
 </style></head><body><svg style="position:absolute;width:0;height:0"><filter id="silkTint" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.2157 0.3373 0.4510 0.5686 0.6510 0.7412 0.8275 0.9176 1.0000"/><feFuncG type="table" tableValues="0.1412 0.1922 0.2824 0.3608 0.4588 0.5373 0.6078 0.8039 0.9529"/><feFuncB type="table" tableValues="0.0745 0.0784 0.1255 0.1961 0.2745 0.3333 0.3725 0.6549 0.8314"/></feComponentTransfer></filter><filter id="keygold" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 -7 7 0 1.74"/></filter></svg>
 <aside id="editor" class="editor" hidden><div class="editor-title"><strong>Редактор · фон и текст</strong><button type="button" id="close-editor" title="Закрыть">×</button></div>
 <div class="tabbar"><button type="button" class="tab active" data-tab="text">Текст</button><button type="button" class="tab" data-tab="save">Сохранение</button></div>
@@ -465,7 +475,7 @@ html:has(#looks[open]){overflow:hidden}
 <div id="text-layer" class="text-layer">
 <header class="cover"><div class="script editable" data-id="cover-caption" data-label="Свадебное приглашение" data-text="1">Свадебное приглашение</div><div class="rule" aria-hidden="true">◇</div><h1 class="couple editable" data-id="names" data-label="ИВАН & ДИАНА" data-text="1">ИВАН <span>&amp;</span> ДИАНА</h1><p class="date editable" data-id="date" data-label="Дата" data-text="1">14.02.2027</p><p class="city editable" data-id="city" data-label="Москва" data-text="1">МОСКВА</p></header>
 <div class="envelope-art" aria-hidden="true"><img src="a29a50c95329.webp" alt=""><span class="sprig"></span></div>
-<section class="section" id="greeting"><div class="headline editable image-heading" data-id="h1" data-label="Дорогие гости!" data-image="1"><img src="4191ac2836c0.png" alt="Дорогие гости!"></div><p class="editable" data-id="invitation-phrase" data-label="Приглашение" data-text="1">Приглашаем вас разделить с нами радость создания нашей семьи!</p></section>
+<section class="section" id="greeting"><div class="headline editable image-heading" data-id="h1" data-label="Дорогие гости!" data-image="1"><img src="4191ac2836c0.png" alt="Дорогие гости!"></div><p class="editable" data-id="invitation-phrase" data-label="Приглашение" data-text="1">Приглашаем вас разделить с нами радость создания нашей семьи!</p><div class="calendar"><div class="month">февраль</div><div class="year">2027</div><div class="week"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span></div><div class="dates"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span class="wedding-day" aria-label="14 февраля — день свадьбы">14<svg aria-hidden="true" viewBox="-35 -31 70 62"><defs><linearGradient id="ink-heart" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#855928"/><stop offset=".31" stop-color="#ac8244"/><stop offset=".56" stop-color="#795126"/><stop offset=".76" stop-color="#bb9151"/><stop offset="1" stop-color="#77491c"/></linearGradient></defs><g fill="none" stroke="url(#ink-heart)" stroke-width="1.25" stroke-linecap="round"><path id="half-heart" d="M0 22 C-9 16 -27 6 -27 -9 C-27 -23 -12 -27 0 -15 C7 -8 10 -19 4 -17 Q2 -17 0 -15 M-26 -4 C-31 -15 -20 -26 -15 -20 C-13 -17 -17 -15 -19 -17 M0 22 C-5 26 -1 29 0 29"/><use href="#half-heart" transform="scale(-1 1)"/></g></svg></span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span></div></div></section>
 <section class="section" id="program"><div class="headline editable image-heading" data-id="h2" data-label="Программа дня" data-image="1"><img src="d10ebe282ae5.png" alt="Программа дня"></div><div class="schedule editable" data-id="schedule" data-label="Программа дня — строки"><div><b><img class="time-glyph" src="712d5b8526e8.png" alt="15:00"></b><span>Сбор гостей</span></div><div><b><img class="time-glyph" src="22dc319a2494.png" alt="16:00"></b><span>Церемония</span></div><div><b><img class="time-glyph" src="a892676a448d.png" alt="17:00"></b><span>Ужин</span></div><div><b><img class="time-glyph" src="4adbe6623df4.png" alt="23:00"></b><span>Завершение вечера</span></div></div></section>
 <section class="section venue" id="venue"><div class="headline editable image-heading" data-id="h5" data-label="Место торжества" data-image="1"><img src="d99830825094.png" alt="Место торжества"></div><p class="editable" data-id="venue-name" data-label="Название отеля" data-text="1">Хилтон Москва Ленинградская</p><p class="editable" data-id="venue-address" data-label="Адрес отеля" data-text="1">Каланчёвская ул., 21/40</p><a class="action editable" data-id="map-button" data-label="Кнопка карты" href="https://yandex.ru/maps/213/moscow/house/kalanchyovskaya_ulitsa_21_40/Z04YcAJhT0QOQFtvfXt2dXxjYg==/" target="_blank" rel="noopener noreferrer">ПОСМОТРЕТЬ КАРТУ</a></section>
 <section class="section" id="dress"><div class="headline editable image-heading" data-id="h3" data-label="Дресс-код" data-image="1"><img src="36167cf756c0.png" alt="Дресс-код"></div><p class="editable" data-id="dress-copy" data-label="Текст дресс-кода" data-text="1">Будем рады, если вы поддержите торжественную атмосферу нашего праздника своими образами: мужчины — в классических костюмах, дамы — в платьях в пол.</p><p class="shoes editable" data-id="shoes-copy" data-label="Обувь для танцев" data-text="1">Не забудьте взять с собой удобную обувь для танцев!</p></section>
@@ -524,7 +534,7 @@ function bbox(selectors){
 }
 function placeOrnaments(){
  const box=$('.ornaments').getBoundingClientRect(), k=box.width/682;
- const pairs=[['#greeting p','#program .headline'],['#program .schedule','.fresco'],['.fresco','#dress .headline'],['#palette .swatches','#wishes .headline'],['#wishes .action:last-child','#confirm .headline']];
+ const pairs=[['.calendar','#program .headline'],['#program .schedule','.fresco'],['.fresco','#dress .headline'],['#palette .swatches','#wishes .headline'],['#wishes .action:last-child','#confirm .headline']];
  $$('.divider').forEach((line,i)=>{
    if(!pairs[i]){line.hidden=true;return}
    const [upper,lower]=pairs[i].map(sel=>$(sel).getBoundingClientRect());
@@ -621,6 +631,10 @@ function moveSection(s,first,y){const el=$(s);el.style.top=(parseFloat(getComput
 const gap=topOf('#program .headline')-endOf('#greeting p');
 
 
+
+const textStyle=getComputedStyle($('#greeting p'));
+for(const attr of ['fontFamily','fontSize','fontWeight','lineHeight','letterSpacing','color'])$('.month').style[attr]=textStyle[attr];
+moveSection('#program','#program .headline',endOf('.calendar')+96);
 const skyY=endOf('#program .schedule')+Math.max(65,gap);
 sky.style.top=skyY+'px';
 moveSection('#venue','#venue .headline',skyY+64);
@@ -689,7 +703,7 @@ const reveal=new IntersectionObserver(es=>{
  n.classList.add('on');reveal.unobserve(n)
  }
 },{rootMargin:'0px 0px -5% 0px'});
-for(const el of $$('.section .headline,.section p:not(.form-status),.schedule>div,.guests,.swatches,.venue .action,.actions,.cover,.footer-block,.signoff,.divider,.fresco')){
+for(const el of $$('.section .headline,.section p:not(.form-status),.schedule>div,.calendar,.guests,.swatches,.venue .action,.actions,.cover,.footer-block,.signoff,.divider,.fresco')){
  el.classList.add('fadein');reveal.observe(el)
 }
 });})();
